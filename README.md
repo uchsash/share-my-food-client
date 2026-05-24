@@ -1,12 +1,30 @@
-# React + Vite
+# Food Share Project - Client Side
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This is the frontend of a full-stack web application built to handle secure food sharing and distribution logistics. This platform provides an intuitive interface for users to share surplus food, minimize waste, and connect with community initiatives.
 
-Currently, two official plugins are available:
+## Live Application
+Check out the deployed site here: 
+https://food-share-f0bc8.web.app
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Repository Structure
+- `src/` (Components & Pages): Contains modular frontend code structured with React and styled using Tailwind CSS/Shadcn configurations (`components.json`).
+- `firebase.json` / `.firebaserc`: Deployment setups and serverless configurations for Firebase hosting and authentication.
+- `vite.config.js` / `tsconfig.json`: Build configurations optimizing the development server using Vite and ensuring strict type-safety with TypeScript.
+- `package.json`: Project dependencies, build scripts, and node module configurations.
 
-## Expanding the ESLint configuration
+## Tech Stack & Security Features
+- **Frontend Architecture:** React built with Vite for optimized, high-performance rendering.
+- **Authentication & Security:** Integrated robust user verification via Firebase, supporting secure Google Social Login and Email authentication workflows alongside JWT route protections.
+- **State Management & API Consumption:** Structured to securely handle JSON data pipelines passing between user sessions and the backend ecosystem.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🔧 Local Installation & Setup
+To pull this repository and run the development server locally, execute the following commands in your terminal:
+
+1. Clone the repository to your machine.
+2. Install the necessary project dependencies:
+   ```bash
+   npm install
+3. Set up your local environment file (.env.local) with your Firebase credentials.
+4. Launch the local Vite development server:
+   ```bash
+   npm run dev
